@@ -37,6 +37,7 @@
 | [0455-assign-cookies](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0860-lemonade-change](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0860-lemonade-change) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
@@ -96,6 +97,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0268-missing-number) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1539-kth-missing-positive-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -107,6 +109,7 @@
 | [0054-spiral-matrix](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1672-richest-customer-wealth) |
 | [1901-find-a-peak-element-ii](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
