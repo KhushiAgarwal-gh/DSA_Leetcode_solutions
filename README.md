@@ -37,6 +37,7 @@
 | [0283-move-zeroes](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0860-lemonade-change](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0860-lemonade-change) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -86,6 +87,7 @@
 | [0242-valid-anagram](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0560-subarray-sum-equals-k](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Binary Search
 |  |
@@ -287,6 +289,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Database
 |  |
