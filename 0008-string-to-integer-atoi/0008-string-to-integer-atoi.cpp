@@ -7,27 +7,35 @@ public:
             i++;
         }
         s=s.substr(i);
-         if(s.empty()) return 0;
-        int sign = +1;
-        long ans = 0;
+       if(s.empty()) return 0;
+        int sign=+1;
+        long ans=0;
+
         if(s[0]=='-'){
-            sign = -1;
+            sign=-1;
         }
-        int maxi = INT_MAX;
-        int mini = INT_MIN;
+        int maxi=INT_MAX;
+        int mini=INT_MIN;
+
         i=(s[0]=='+'||s[0]=='-')?1:0;
         while(i<s.length()){
-            if(s[i]==' '||!isdigit(s[i])) break;
-            ans = ans*10+(s[i]-'0');
+            if(s[i] == ' ' || !isdigit(s[i])) break;
 
-            if (sign==-1&&(-1*ans)<mini){
+             ans = ans * 10 + (s[i] - '0');
+
+            if(sign == -1 && (-1 * ans) < mini) {
                 return mini;
             }
-            if(sign==1&&(1*ans)>maxi){
+
+            if(sign == 1 && (1 * ans) > maxi) {
                 return maxi;
             }
+
             i++;
         }
-        return (sign*ans);
+
+        return (sign * ans);
+    
+
     }
 };
