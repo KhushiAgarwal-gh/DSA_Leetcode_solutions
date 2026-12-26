@@ -1,25 +1,26 @@
+
 class Solution {
 public:
-    vector<string>ans;
-    void solve(string s,int open,int close,int n){
-        if(s.length()==2*n){
+    void solve(int open, int close, int n, string s,
+               vector<string>& ans) {
+
+        if(s.size() == 2*n) {
             ans.push_back(s);
             return;
         }
-        if(open<n){
-            s.push_back('(');
-            solve(s,open+1,close,n);
-            s.pop_back();
-        }
-        if(close<open){
-            s.push_back(')');
-            solve(s,open,close+1,n);
-            s.pop_back();
+
+        if(open < n) {
+            solve(open+1, close, n, s+'(', ans);
         }
 
+        if(close < open) {
+            solve(open, close+1, n, s+')', ans);
+        }
     }
+
     vector<string> generateParenthesis(int n) {
-        solve("",0,0,n);
+        vector<string> ans;
+        solve(0, 0, n, "", ans);
         return ans;
     }
 };
