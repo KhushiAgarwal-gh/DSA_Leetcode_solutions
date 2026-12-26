@@ -395,6 +395,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Z Algorithm
 |  |
 | ------- |
