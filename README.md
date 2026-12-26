@@ -394,6 +394,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/KhushiAgarwal-gh/DSA_Leetcode_solutions/tree/master/1021-remove-outermost-parentheses) |
 ## Z Algorithm
 |  |
 | ------- |
