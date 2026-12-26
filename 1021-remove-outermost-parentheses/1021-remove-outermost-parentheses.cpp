@@ -1,16 +1,23 @@
 class Solution {
 public:
     string removeOuterParentheses(string s) {
-        int cnt = 0;
-        string ans = "";
+        int depth=0;
+        string ans="";
         for(int i=0;i<s.length();i++){
-            if(s[i]==')')
-            cnt--;
-            if(cnt!=0)
-            ans+=s[i];
-            if(s[i]=='(')
-            cnt++;
+            if(s[i]=='('){
+            if(depth>0){
+                ans+=s[i];
+            }
+            depth++;
+            }
+            else{
+                depth--;
+                if(depth>0){
+                    ans+=s[i];
+                }
+            }
         }
         return ans;
     }
 };
+
